@@ -1,5 +1,5 @@
 
-public class elina {
+public class H1_main {
 
 	public static void main(String[] args) {
 		int z = 48;
